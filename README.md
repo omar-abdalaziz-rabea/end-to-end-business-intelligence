@@ -18,6 +18,9 @@ An interactive Business Intelligence project developed using Microsoft Power BI 
 
 Star Schema Data Model
 
+NOTE:
+    Each folder has its own README file including Business questions.
+
 ![Star Schema Model](images/Star_Schema_model.png)
 
 📊 Business Intelligence Reports
